@@ -1,0 +1,8 @@
+aiohttp
+numpy
+matplotlib
+scikit-learn
+tkinter
+pandas
+statsmodels
+pmdarima
